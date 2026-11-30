@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440">
+<rect width="400" height="440" fill="#eee9e0"/><rect x="18" y="18" width="364" height="404" rx="4" fill="#e5ded2"/>
+<circle cx="200" cy="205" r="150" fill="#b8a99b" opacity=".16"/>
+<path d="M70 365 H330" stroke="#c8bcae" stroke-width="2"/>
+<path d="M135 95 L265 95 L250 205 L235 330 L190 330 L195 205 L180 330 L135 330 L150 205 Z" fill="#d1c5b5" stroke="#62594f" stroke-width="3"/><path d="M135 110 L265 110 M200 110 L200 205" stroke="#62594f" stroke-width="3"/>
+<text x="200" y="390" text-anchor="middle" font-family="Georgia,serif" font-size="13" letter-spacing="3" fill="#756b60">AURELLE · TROUSERS</text>
+<text x="200" y="410" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="2" fill="#92877b">STYLE 135</text>
+</svg>
