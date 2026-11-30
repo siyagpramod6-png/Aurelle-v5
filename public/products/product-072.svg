@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440">
+<rect width="400" height="440" fill="#eee9e0"/><rect x="18" y="18" width="364" height="404" rx="4" fill="#e5ded2"/>
+<circle cx="200" cy="205" r="150" fill="#8d8177" opacity=".16"/>
+<path d="M70 365 H330" stroke="#c8bcae" stroke-width="2"/>
+<path d="M145 125 Q200 80 255 125 L275 300 Q200 340 125 300 Z" fill="#8d8177" stroke="#62594f" stroke-width="3"/><path d="M145 145 Q200 180 255 145" fill="none" stroke="#f1e9dc" stroke-width="3"/>
+<text x="200" y="390" text-anchor="middle" font-family="Georgia,serif" font-size="13" letter-spacing="3" fill="#756b60">AURELLE · ACCESSORIES</text>
+<text x="200" y="410" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="2" fill="#92877b">STYLE 072</text>
+</svg>
