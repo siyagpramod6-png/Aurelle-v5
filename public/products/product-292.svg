@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440">
+<rect width="400" height="440" fill="#eee9e0"/><rect x="18" y="18" width="364" height="404" rx="4" fill="#e5ded2"/>
+<circle cx="200" cy="205" r="150" fill="#8d8177" opacity=".16"/>
+<path d="M70 365 H330" stroke="#c8bcae" stroke-width="2"/>
+<path d="M145 105 L105 125 L75 210 L112 226 L128 185 L128 330 L272 330 L272 185 L288 226 L325 210 L295 125 L255 105 L225 130 L175 130 Z" fill="#8d8177" stroke="#62594f" stroke-width="3"/><path d="M175 130 L200 160 L225 130" fill="none" stroke="#62594f" stroke-width="3"/><path d="M200 160 L200 330" stroke="#62594f" stroke-width="2"/><path d="M155 230 L185 230 M215 230 L245 230" stroke="#62594f" stroke-width="2"/>
+<text x="200" y="390" text-anchor="middle" font-family="Georgia,serif" font-size="13" letter-spacing="3" fill="#756b60">AURELLE · SWEATSHIRTS</text>
+<text x="200" y="410" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="2" fill="#92877b">STYLE 292</text>
+</svg>
