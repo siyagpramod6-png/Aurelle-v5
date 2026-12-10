@@ -19,7 +19,7 @@ export const products: Product[] = [
     "tag": "BESTSELLER",
     "description": "Men · heritage design in a considered premium finish. Made for versatile, elevated everyday styling.",
     "gender": "Men",
-    "image": "/products/product-001.svg"
+    "image": "/products/product-001.png"
   },
   {
     "id": 2,
